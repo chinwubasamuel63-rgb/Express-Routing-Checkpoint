@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+/* Navbar container */
+.navbar {
+  background-color: #2f3640;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: #dcdde1;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.navbar button:hover {
+  color: white;
+  background-color: #718093;
+}
+
+.navbar button.active-btn {
+  color: white;
+  background-color: #00a8ff;
+}
+
+/* Page content area */
+.page-content {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.page-content h1 {
+  color: #2f3640;
+}
+
+/* Fullscreen overlays for Loading & Locked state */
+.status-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.lock-bg {
+  background-color: #1e272e;
+}
+
+.lock-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  max-width: 450px;
+}
+
+.lock-card h1 {
+  color: #e84118;
+  margin-top: 0;
+}
+
+.lock-card p {
+  font-size: 16px;
+  color: #7f8c8d;
+  font-weight: normal;
+  line-height: 1.5;
+}
